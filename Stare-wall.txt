@@ -1,3 +1,112 @@
+#there are 2 versions, one made by me one edited by chatgpt
+Chatgpt:
+## Core Mechanic: STARE WALL
+
+The defining mechanic of the game is that the environment changes when it is no longer being observed.
+
+This is not simply a system that moves a few furniture objects after the player leaves a room.
+
+### Observation Rules
+
+- A room is considered observed only when it is within the player's effective viewing area, within visual range, and has an unobstructed line of sight.
+- The player does NOT need to leave the room for it to become unobserved.
+- Turning away from a room can make it unobserved even while the player remains inside it.
+- The flashlight affects effective visibility and observation range.
+- Do not use the player's room membership as proof that the room is being observed.
+
+### Complete Room Mutation
+
+When a room remains unobserved for the configured delay:
+
+1. Generate a new deterministic visual arrangement using the world seed, room ID, and mutation count.
+2. Reposition and rotate the room's main furniture groups.
+3. Change the overall furniture arrangement, not just individual object positions.
+4. Change selected decorative details, lighting, curtains, windows, and wall objects.
+5. Occasionally use a different arrangement or visual variation appropriate to the room type.
+6. Preserve the room's identity and purpose, but make its new arrangement noticeably different.
+7. Keep the room simple. Do not fill it with unnecessary random furniture.
+8. Preserve door connections, collision boundaries, navigation, objectives, and accessibility.
+
+When the player looks back, the room should feel like a different arrangement of the same place.
+
+The player should gradually question whether their memory of the room is correct.
+
+## House Layout and Interior Design
+
+The house must feel like an actual house, not a maze.
+
+- Create one large, open living room as the central shared space.
+- The living room must be a genuine room, not an elongated corridor.
+- Connect other rooms through visible, functional doors.
+- Include distinct room types such as bedrooms, kitchen, bathroom, office, and storage rooms.
+- Give every room a recognizable purpose and visual identity.
+- Keep rooms minimally furnished, with only a few appropriate furniture pieces.
+- Avoid random clutter and excessive decorative objects.
+- The living room is the primary monster activity area.
+- Other rooms may provide safer areas, but their safety must follow explicit gameplay rules.
+- All doors must be visible, interactive, and physically functional.
+
+## Psychological Horror Design
+
+Use psychological research as a design reference, not as a promise of a specific biological response.
+
+Focus on:
+
+- Uncertainty and anticipation.
+- Visual attention and change blindness.
+- Familiar environments becoming unreliable.
+- Perceptual mismatch in character appearance and movement.
+- Intermittent environmental sounds and controlled silence.
+- Threat proximity and limited information.
+- Gradual escalation rather than constant jumpscares.
+
+Do not claim that specific sound frequencies automatically raise cortisol or cause fear.
+
+Do not claim that the game can directly activate a particular brain region.
+
+### Sound Design
+
+- Use a controlled low-mid ambient drone.
+- Optionally add quiet pink-noise-like ambience.
+- Use intermittent air movement, distant knocks, window rattles, and environmental creaks.
+- Design monster vocalizations using spectral filtering and irregular amplitude modulation.
+- Treat the approximately 30–150 Hz scream modulation range as an artistic reference to acoustic roughness research, not as a guaranteed fear formula.
+- Provide independent volume controls and prevent excessive loudness.
+
+### Uncanny Character Design
+
+The monster must have coherent humanoid anatomy and a recognizable silhouette.
+
+Use perceptual mismatch rather than arbitrary deformation:
+
+- Slightly unusual but coherent proportions.
+- Subtle differences between eye movement and head movement.
+- Delayed or stiff body motion.
+- Unnatural pauses.
+- Facial expressions that do not perfectly match body behavior.
+
+Do not assume that a specific percentage of human likeness guarantees an uncanny effect.
+
+Apply the same design philosophy to environmental details and illusions, not only to the monster.
+
+## Development and Testing
+
+Build the game in sequential, playable development milestones.
+
+Each milestone must:
+
+1. Add a complete working system.
+2. Preserve previously completed systems.
+3. Include a test checklist.
+4. Be tested before the next milestone begins.
+5. Avoid placeholder mechanics and decorative-only features.
+
+The final deliverable must remain one complete HTML file.
+
+Do not claim a feature has passed testing unless the corresponding test was actually executed.
+___
+me:
+
 You'll make a horror game in HTML5 called "stare-wall".
 
 The start menu is simple: a dark wallpaper with thunder that makes the wallpaper glow, and three options: Play, Settings, and Exit.
