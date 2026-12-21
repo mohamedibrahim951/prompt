@@ -1,0 +1,34 @@
+You'll make a horror game in HTML5 called "stare-wall".
+
+The start menu is simple: a dark wallpaper with thunder that makes the wallpaper glow, and three options: Play, Settings, and Exit.
+
+Settings opens a window with a few options. The UI is black with pale white bleeding. The settings are:
+Quality: default, low (480p), mid (900p), high (FHD), peak (UHD)
+Difficulty: easy, normal, hard
+The higher the difficulty, the harder the game gets.
+
+On top of the game there is a big title in the same font (pale white bleeds) called "STARE WALL".
+
+When the player clicks Play, he enters a room.
+
+For the background sound, I want two layers. The first is an uncomfortable noise that raises cortisol, so I'm using psychology here: 180-250 Hz mixed with low pink noise, because that range makes the player feel uneasy even when nothing is happening. The second is a scary air voice that fades in and out instead of staying consistent, at 0.5 kHz-4 kHz, because a sound that comes and goes makes the player feel like something is moving around him. Check the wrong information about these frequencies and correct them from your research before you build anything.
+
+The environment is minimal and low quality, old rooms with a vase, walls, and windows. The player hears knocks, and the vase falls on its own when you're not looking at it. A window opens by itself and you see the night with fog and thunder, and the window opens in parallel with the thunders and glows. I want these events to feel like the room is alive, not like random scripted scares.
+
+The player is in first person view with a flashlight, and his mission is to escape from this weird place. He has to be careful, because when he leaves the flashlight area and comes back to the same place, he sees that this is not THE ROOM. I'll do that with a math algorithm that generates sorted random rooms, so the room changes when you don't stare at it. That's why the game is called "stare wall", because the whole mechanic is built on the idea that you have to keep looking at the place for it to stay the same.
+
+There are rooms the player can hide in, and a place where he must collect some eyes and hints to see the exit. When he finds it and escapes, he wins. The living room is almost empty, and it's where the scary mob can track you and find you, while in the other rooms he is safe.
+
+The scary mob: if he catches the player and eats him, the player loses. The higher the difficulty, the smarter and faster he is. His voice is scary, and using psychology I want a scary loud scream that activates the fear center in the human brain. When he is close to the player, the ground starts shaking, the windows hit hard, loud thunders play, things break, and the player starts breathing from fear. He MUST find a room to hide in. If the mob finds him, show the bloody word "RUN".
+
+The mob is smart, and he makes fake mirages and illusions. The player sees an aesthetic room with shiny light, and when he comes closer the mob shows himself and chases the player until the player opens the door and hides in the room.
+
+For the mob design, search on "Uncanny Valley". Uncanny Valley is when something feels like a human or an animal but it's not a human, it's 90% human and weird, and research says robots scare people because they are in the Uncanny Valley. In psychology the Uncanny Valley mostly raises cortisol, so I want to use some Uncanny Valley examples to make the scary mob, and he is moving on his feet. The mob makes smart mirages but noticeable, like shiny places, golden valley, sun, and a park, and then it disappears when he comes closer, because the mirage is meant to pull the player in, not to fool him completely. Do not make just geometric shapes. Use open source shaders, and make characters with many triangles so they sit in the Uncanny Valley. I'll give you an example of Uncanny Valley, and you remaster it to be horror, not only weird. Design each part of the game to be in the Uncanny Valley, not just the mob.
+
+There is a danger gauge at the top right. When the player goes to these places it becomes red and starts going up and down. I want it to be a clone of the Hitman games: when the ghost is far it becomes blue, and when he comes closer it becomes red, because the player needs to read the danger without seeing the mob directly.
+
+Before you start building the game, search for everything I told you and read research about it: Uncanny Valley, what vibe raises cortisol, the fear center in the brain, what kind of voices raise cortisol, how to raise it in a horror game in general, and the Hitman game danger gauge. Check the wrong information about frequency and edit it from your research. After you finish searching, rewrite the frequencies and the wrong details in this prompt.
+
+You can use open source tools and voices and edit them, but give me all the sources you've got from them.
+
+Separate the game into chunks that work, so I can test each chunk, and make high effort in every chunk to give me an actual horror game.
