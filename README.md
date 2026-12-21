@@ -1,2 +1,0 @@
-# prompt
-my prompts
