@@ -1,0 +1,60 @@
+the examples part is for reader only
+the actual one is short
+but i edited it :
+Chapter -1:
+
+before you start:
+
+check X.md then read chapter X&Y&Z ,then read chapter A&B&C then after finish the code check result-way.md(which is chapter 7&8&9)
+
+Chapter 0: Definitions
+
+This chapter establishes a shared vocabulary for the project. Because terms like "whitelist" can vary across different contexts, the definitions here specify exactly what is meant within this document.
+
+Example: Lightweight app: An app that is small in size and requirements, such that a mid-range PC from 12-15 years ago can handle it.
+
+Mid-range PC definition: For Intel, it means a "Core i5" or "Xeon E3". For AMD, it means an "A-series" or "FX 4xxx/6xxx". For GPUs, it includes the GT series or AMD HD/R5/R7, or Nvidia GTX 2xx-6xx.
+
+(and so on...)
+
+Chapter 1: How-To
+
+Instructions on how the AI should write or add code (especially if I have created a specific API for it), and exactly where to place the code.
+
+Chapter 2: Forbidden and Allowed
+
+Absolute rules: things the AI MUST or MUST NOT do, ever.
+
+Examples: Do not modify the UX I designed. Do not guess instead of searching. Do not be lazy and miss detials DELIBERATELY
+
+Chapter 3: Guidance
+
+The principles the AI must follow, or a specific order for a particular structure.
+
+Examples: Read file X before continuing to Chapter 4. Principle 1: Do not reinvent the wheel—search before writing a core function. If a tool exists in our context, use it. If you have no access, tell me before starting what tools you need to download.
+
+Chapter 4: Quotas and Limits
+
+What the user is limited to, and the user's quotas.
+
+Examples: The user can edit a file from the library, but cannot edit the library file called "X.txt". The user has a strict 2-hour quota.
+
+Chapter 5: Validation
+
+Actual testing. Does the tool work or not? Validate through tests, not by guessing.
+
+Chapter 6: Tools
+
+The tools I have provided to the AI (if any). The AI must use only these tools, as directed in the Guidance chapter, to do its work.
+Chapter 7: Final result
+1-Gigignore:
+do .gitignore for cache files and tests picture
+2- project structure:
+Give me the final structure of the project
+3- tests: give me a markdown document for the tests you've done and a list for what you CAN'T do
+3-docs:
+-go outside of project folder, create Dev DOCS which it teach him : how to contribute,the file structure, and what does each file and/or folder DO
+-regarding Agents.md do a folder outside of the project called "AI DOCS" which teach the ai  what is this project,definitions(like this prompt),and give him the full context,
+-README.md: at the top "to contribute press here[the link of CONTRIBUTE doc from Dev DOCS] quick tutorial to launch the app/tool
+4- output:
+give me the output in zipped file,to be : Dev DOCS & AI DOCS & project folder
